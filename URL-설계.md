@@ -11,7 +11,7 @@
 
 ### PUT /problem/_**<문제 번호>**_ HTTP/1.1
 
-- _**<문제 번호>**_에 해당하는 문제를 http request의 _payload_로 업데이트
+- _**<문제 번호>**_에 해당하는 문제를 _http request_의 _payload_로 업데이트
 
 ### GET /problem/_**<문제 번호>**_ HTTP/1.1
 
@@ -19,7 +19,7 @@
 
 ### POST /problem/ HTTP/1.1
 
-- 새로운 문제를 http request의 _payload_로 등록
+- 새로운 문제를 _http request_의 _payload_로 등록
 
 ### GET /problem/ HTTP/1.1
 
