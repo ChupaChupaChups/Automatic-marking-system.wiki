@@ -1,3 +1,26 @@
-# RESTfull API 엄수!
+# [RESTfull API](https://spoqa.github.io/2012/02/27/rest-introduction.html) 엄수!
+[설계 가이드](http://bcho.tistory.com/953)
 
 ***
+
+## 1. 문제
+
+### DELETE /problem/_**<문제 번호>**_ HTTP/1.1
+
+- _**<문제 번호>**_에 해당하는 문제 삭제
+
+### PUT /problem/_**<문제 번호>**_ HTTP/1.1
+
+- _**<문제 번호>**_에 해당하는 문제를 http request의 _payload_로 업데이트
+
+### GET /problem/_**<문제 번호>**_ HTTP/1.1
+
+- _**<문제 번호>**_에 해당하는 문제 조회
+
+### POST /problem/ HTTP/1.1
+
+- 새로운 문제를 http request의 _payload_로 등록
+
+### GET /problem/ HTTP/1.1
+
+- 모든 문제들을 한번에 조회
