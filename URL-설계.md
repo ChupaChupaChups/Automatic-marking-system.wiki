@@ -5,22 +5,22 @@
 
 ## 1. 문제
 
-### DELETE /problem/_**<문제 번호>**_ HTTP/1.1
+### DELETE /problems/_**<문제 번호>**_ HTTP/1.1
 
 - _**<문제 번호>**_에 해당하는 문제 삭제
 
-### PUT /problem/_**<문제 번호>**_ HTTP/1.1
+### PUT /problems/_**<문제 번호>**_ HTTP/1.1
 
 - _**<문제 번호>**_에 해당하는 문제를 _http request_의 _payload_로 업데이트
 
-### GET /problem/_**<문제 번호>**_ HTTP/1.1
+### GET /problems/_**<문제 번호>**_ HTTP/1.1
 
 - _**<문제 번호>**_에 해당하는 문제 조회
 
-### POST /problem/ HTTP/1.1
+### POST /problems/ HTTP/1.1
 
 - 새로운 문제를 _http request_의 _payload_로 등록
 
-### GET /problem/ HTTP/1.1
+### GET /problems/ HTTP/1.1
 
 - 모든 문제들을 한번에 조회
