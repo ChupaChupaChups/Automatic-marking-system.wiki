@@ -61,3 +61,9 @@
 ### POST /login HTTP/1.1
 
 - _**Http request**_의 _**payload**_로 로그인
+
+## 4. 로그아웃
+
+### GET /logout HTTP/1.1
+
+- 로그아웃 후 /index로 리다이렉트
