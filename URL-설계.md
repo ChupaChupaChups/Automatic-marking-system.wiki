@@ -67,3 +67,8 @@
 ### GET /logout HTTP/1.1
 
 - 로그아웃 후 /index로 리다이렉트
+
+## 5. Drag & Drop
+
+- https://protonet.com/blog/html5-experiment-drag-drop-of-folders/
+- https://css-tricks.com/drag-and-drop-file-uploading/
